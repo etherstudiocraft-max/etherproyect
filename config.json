@@ -1,0 +1,46 @@
+{
+  "version": "1.0.22",
+  "actualizacion": "2025-11-04",
+  "ignorar_general": ["config/", "saves/", "options.txt", "xaerox"],
+  "modpacks": [
+    {
+      "id": "1",
+      "nombre": "UtopyCraft 3",
+      "versionModpack": "1.2.5",
+      "versionMinecraft": "1.20.1",
+      "modloader": "forge",
+      "versionModloader": "1.20.1-47.4.10",
+      "urlLogo": "https://i.imgur.com/YIJADWL.png",
+      "urlFondo": "https://i.imgur.com/thlZTSs.png",
+      "urlCarpeta": "https://www.dropbox.com/scl/fi/s5n9rl02hl882yskw31wy/UtopyCraft.zip?rlkey=6rmxqw4xcx1n1elmyl71in0io&st=d4opj0tc&dl=1",
+      "contraseña": "2025",
+      "ignorar": ["!general"]
+    },
+    {
+      "id": "2",
+      "nombre": "PokheKingdom",
+      "versionModpack": "1.0.0",
+      "versionMinecraft": "1.21.1",
+      "modloader": "neoforge",
+      "versionModloader": "21.1.213",
+      "urlLogo": "https://i.imgur.com/ytI5oJx.png",
+      "urlFondo": "https://i.imgur.com/I7nnc23.png",
+      "urlCarpeta": "https://www.dropbox.com/scl/fi/o7egtbzmpwoxg9ky2f8on/Pokhe-Kingdom.zip?rlkey=hssjjrffzupqst7vposm7gcyl&st=vxi7tuy2&dl=1",
+      "contraseña": "2025",
+      "ignorar": ["xaero" , "XaeroWaypoints_BACKUP240807"]
+    },
+    {
+      "id": "3",
+      "nombre": "Modpack VIP Privado",
+      "versionModpack": "1.0.0",
+      "versionMinecraft": "1.20.1",
+      "modloader": "forge",
+      "versionModloader": "1.20.1-47.4.10",
+      "urlLogo": "https://i.imgur.com/YIJADWL.png",
+      "urlFondo": "https://i.imgur.com/thlZTSs.png",
+      "urlCarpeta": "https://www.dropbox.com/scl/fi/s5n9rl02hl882yskw31wy/UtopyCraft.zip?rlkey=6rmxqw4xcx1n1elmyl71in0io&st=a96zzuco&dl=1",
+      "contraseña": "",
+      "ignorar": ["xaero" , "XaeroWaypoints_BACKUP240807"]
+    }
+  ]
+}
