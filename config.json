@@ -27,7 +27,7 @@
       "urlFondo": "https://i.imgur.com/I7nnc23.png",
       "urlCarpeta": "https://www.dropbox.com/scl/fi/o7egtbzmpwoxg9ky2f8on/Pokhe-Kingdom.zip?rlkey=hssjjrffzupqst7vposm7gcyl&st=vxi7tuy2&dl=1",
       "contraseña": "2025",
-      "ignorar": ["xaero" , "XaeroWaypoints_BACKUP240807"]
+      "ignorar": ["xaero", "XaeroWaypoints_BACKUP240807"]
     },
     {
       "id": "3",
@@ -40,7 +40,7 @@
       "urlFondo": "https://i.imgur.com/thlZTSs.png",
       "urlCarpeta": "https://www.dropbox.com/scl/fi/s5n9rl02hl882yskw31wy/UtopyCraft.zip?rlkey=6rmxqw4xcx1n1elmyl71in0io&st=a96zzuco&dl=1",
       "contraseña": "",
-      "ignorar": ["xaero" , "XaeroWaypoints_BACKUP240807"]
+      "ignorar": ["xaero", "XaeroWaypoints_BACKUP240807"]
     }
   ]
 }
